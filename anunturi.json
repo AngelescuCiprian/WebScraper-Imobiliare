@@ -1,0 +1,839 @@
+[
+  {
+    "titlu": "Apartament cu 2 camere semidecomandat \\u00een Militari",
+    "pret_eur": "67000",
+    "suprafata_mp": "N/A",
+    "pret_pe_mp": "N/A",
+    "zona": "Militari",
+    "oras": "Sector 6",
+    "link": "https://www.imobiliare.ro/oferta/XGB700005"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Pipera",
+    "pret_eur": "96900",
+    "suprafata_mp": "43",
+    "pret_pe_mp": 2253,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XCT80000R"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Pipera",
+    "pret_eur": "199900",
+    "suprafata_mp": "91",
+    "pret_pe_mp": 2196,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XCT80000M"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Pipera",
+    "pret_eur": "127500",
+    "suprafata_mp": "91",
+    "pret_pe_mp": 1401,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002FB"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Pipera",
+    "pret_eur": "116000",
+    "suprafata_mp": "79",
+    "pret_pe_mp": 1468,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002FA"
+  },
+  {
+    "titlu": "Apartament cu 2 camere \\u00een Pipera",
+    "pret_eur": "86289",
+    "suprafata_mp": "50",
+    "pret_pe_mp": 1725,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002B5"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Pipera",
+    "pret_eur": "98771",
+    "suprafata_mp": "50",
+    "pret_pe_mp": 1975,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001OJ"
+  },
+  {
+    "titlu": "Apartament cu 2 camere semidecomandat \\u00een Pipera",
+    "pret_eur": "219318",
+    "suprafata_mp": "56",
+    "pret_pe_mp": 3916,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XG3600000"
+  },
+  {
+    "titlu": "Apartament cu 3 camere \\u00een Parcul Carol",
+    "pret_eur": "212500",
+    "suprafata_mp": "125",
+    "pret_pe_mp": 1700,
+    "zona": "Parcul Carol",
+    "oras": "Sector 4",
+    "link": "https://www.imobiliare.ro/oferta/XCKN0000A"
+  },
+  {
+    "titlu": "Garsonier\\u0103 semidecomandat\\u0103 \\u00een Central",
+    "pret_eur": "66000",
+    "suprafata_mp": "N/A",
+    "pret_pe_mp": "N/A",
+    "zona": "Central",
+    "oras": "Ultracentral",
+    "link": "https://www.imobiliare.ro/oferta/XGAF00000"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Noua",
+    "pret_eur": "138380",
+    "suprafata_mp": "74",
+    "pret_pe_mp": 1870,
+    "zona": "Noua",
+    "oras": "Brasov",
+    "link": "https://www.imobiliare.ro/oferta/XCAD0001F"
+  },
+  {
+    "titlu": "Garsonier\\u0103 decomandat\\u0103 \\u00een Tractorul",
+    "pret_eur": "92700",
+    "suprafata_mp": "37",
+    "pret_pe_mp": 2505,
+    "zona": "Tractorul",
+    "oras": "Brasov",
+    "link": "https://www.imobiliare.ro/oferta/XF6U0000R"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Pipera",
+    "pret_eur": "179900",
+    "suprafata_mp": "114",
+    "pret_pe_mp": 1578,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XENF0009T"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Bartolomeu",
+    "pret_eur": "124800",
+    "suprafata_mp": "52",
+    "pret_pe_mp": 2400,
+    "zona": "Bartolomeu",
+    "oras": "Brasov",
+    "link": "https://www.imobiliare.ro/oferta/XAF300002"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Nord",
+    "pret_eur": "181800",
+    "suprafata_mp": "73",
+    "pret_pe_mp": 2490,
+    "zona": "Nord",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/X49J0007C"
+  },
+  {
+    "titlu": "Garsonier\\u0103 semidecomandat\\u0103 \\u00een Pipera",
+    "pret_eur": "109000",
+    "suprafata_mp": "48",
+    "pret_pe_mp": 2270,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XG3F00001"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Militari",
+    "pret_eur": "134850",
+    "suprafata_mp": "72",
+    "pret_pe_mp": 1872,
+    "zona": "Militari",
+    "oras": "Sector 6",
+    "link": "https://www.imobiliare.ro/oferta/X9PA0037R"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "420000",
+    "suprafata_mp": "N/A",
+    "pret_pe_mp": "N/A",
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XFOS00006"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "210000",
+    "suprafata_mp": "52",
+    "pret_pe_mp": 4038,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XFOS00002"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "270000",
+    "suprafata_mp": "53",
+    "pret_pe_mp": 5094,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XFOS00003"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "242412",
+    "suprafata_mp": "73",
+    "pret_pe_mp": 3320,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002GG"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "236000",
+    "suprafata_mp": "62",
+    "pret_pe_mp": 3806,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002GD"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "266796",
+    "suprafata_mp": "133",
+    "pret_pe_mp": 2005,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002G7"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "201000",
+    "suprafata_mp": "74",
+    "pret_pe_mp": 2716,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002G6"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "278588",
+    "suprafata_mp": "43",
+    "pret_pe_mp": 6478,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002G5"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "214364",
+    "suprafata_mp": "98",
+    "pret_pe_mp": 2187,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002A0"
+  },
+  {
+    "titlu": "Penthouse cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "242000",
+    "suprafata_mp": "100",
+    "pret_pe_mp": 2420,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF00278"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "202639",
+    "suprafata_mp": "98",
+    "pret_pe_mp": 2067,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF0024S"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "219318",
+    "suprafata_mp": "74",
+    "pret_pe_mp": 2963,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001VO"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "280250",
+    "suprafata_mp": "85",
+    "pret_pe_mp": 3297,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001IP"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "218900",
+    "suprafata_mp": "87",
+    "pret_pe_mp": 2516,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001IK"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Berceni",
+    "pret_eur": "69421",
+    "suprafata_mp": "N/A",
+    "pret_pe_mp": "N/A",
+    "zona": "Berceni",
+    "oras": "Sector 4",
+    "link": "https://www.imobiliare.ro/oferta/XCIQ206LK"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Pipera",
+    "pret_eur": "96900",
+    "suprafata_mp": "43",
+    "pret_pe_mp": 2253,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XCT80000R"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Pipera",
+    "pret_eur": "199900",
+    "suprafata_mp": "91",
+    "pret_pe_mp": 2196,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XCT80000M"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Pipera",
+    "pret_eur": "127500",
+    "suprafata_mp": "91",
+    "pret_pe_mp": 1401,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002FB"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Pipera",
+    "pret_eur": "116000",
+    "suprafata_mp": "79",
+    "pret_pe_mp": 1468,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002FA"
+  },
+  {
+    "titlu": "Apartament cu 2 camere \\u00een Pipera",
+    "pret_eur": "86289",
+    "suprafata_mp": "50",
+    "pret_pe_mp": 1725,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002B5"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Pipera",
+    "pret_eur": "98771",
+    "suprafata_mp": "50",
+    "pret_pe_mp": 1975,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001OJ"
+  },
+  {
+    "titlu": "Apartament cu 2 camere semidecomandat \\u00een Pipera",
+    "pret_eur": "219318",
+    "suprafata_mp": "56",
+    "pret_pe_mp": 3916,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XG3600000"
+  },
+  {
+    "titlu": "Apartament cu 3 camere \\u00een Parcul Carol",
+    "pret_eur": "212500",
+    "suprafata_mp": "125",
+    "pret_pe_mp": 1700,
+    "zona": "Parcul Carol",
+    "oras": "Sector 4",
+    "link": "https://www.imobiliare.ro/oferta/XCKN0000A"
+  },
+  {
+    "titlu": "Garsonier\\u0103 semidecomandat\\u0103 \\u00een Central",
+    "pret_eur": "66000",
+    "suprafata_mp": "N/A",
+    "pret_pe_mp": "N/A",
+    "zona": "Central",
+    "oras": "Ultracentral",
+    "link": "https://www.imobiliare.ro/oferta/XGAF00000"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Noua",
+    "pret_eur": "138380",
+    "suprafata_mp": "74",
+    "pret_pe_mp": 1870,
+    "zona": "Noua",
+    "oras": "Brasov",
+    "link": "https://www.imobiliare.ro/oferta/XCAD0001F"
+  },
+  {
+    "titlu": "Garsonier\\u0103 decomandat\\u0103 \\u00een Tractorul",
+    "pret_eur": "92700",
+    "suprafata_mp": "37",
+    "pret_pe_mp": 2505,
+    "zona": "Tractorul",
+    "oras": "Brasov",
+    "link": "https://www.imobiliare.ro/oferta/XF6U0000R"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Pipera",
+    "pret_eur": "179900",
+    "suprafata_mp": "114",
+    "pret_pe_mp": 1578,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XENF0009T"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Bartolomeu",
+    "pret_eur": "124800",
+    "suprafata_mp": "52",
+    "pret_pe_mp": 2400,
+    "zona": "Bartolomeu",
+    "oras": "Brasov",
+    "link": "https://www.imobiliare.ro/oferta/XAF300002"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Nord",
+    "pret_eur": "181800",
+    "suprafata_mp": "73",
+    "pret_pe_mp": 2490,
+    "zona": "Nord",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/X49J0007C"
+  },
+  {
+    "titlu": "Garsonier\\u0103 semidecomandat\\u0103 \\u00een Pipera",
+    "pret_eur": "109000",
+    "suprafata_mp": "48",
+    "pret_pe_mp": 2270,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XG3F00001"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Militari",
+    "pret_eur": "134850",
+    "suprafata_mp": "72",
+    "pret_pe_mp": 1872,
+    "zona": "Militari",
+    "oras": "Sector 6",
+    "link": "https://www.imobiliare.ro/oferta/X9PA0037R"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "420000",
+    "suprafata_mp": "N/A",
+    "pret_pe_mp": "N/A",
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XFOS00006"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "210000",
+    "suprafata_mp": "52",
+    "pret_pe_mp": 4038,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XFOS00002"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "270000",
+    "suprafata_mp": "53",
+    "pret_pe_mp": 5094,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XFOS00003"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "242412",
+    "suprafata_mp": "73",
+    "pret_pe_mp": 3320,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002GG"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "236000",
+    "suprafata_mp": "62",
+    "pret_pe_mp": 3806,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002GD"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "266796",
+    "suprafata_mp": "133",
+    "pret_pe_mp": 2005,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002G7"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "201000",
+    "suprafata_mp": "74",
+    "pret_pe_mp": 2716,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002G6"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "278588",
+    "suprafata_mp": "43",
+    "pret_pe_mp": 6478,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002G5"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "214364",
+    "suprafata_mp": "98",
+    "pret_pe_mp": 2187,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002A0"
+  },
+  {
+    "titlu": "Penthouse cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "242000",
+    "suprafata_mp": "100",
+    "pret_pe_mp": 2420,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF00278"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "202639",
+    "suprafata_mp": "98",
+    "pret_pe_mp": 2067,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF0024S"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "219318",
+    "suprafata_mp": "74",
+    "pret_pe_mp": 2963,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001VO"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "280250",
+    "suprafata_mp": "85",
+    "pret_pe_mp": 3297,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001IP"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "218900",
+    "suprafata_mp": "87",
+    "pret_pe_mp": 2516,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001IK"
+  },
+  {
+    "titlu": "Apartament cu 3 camere \\u00een Pipera",
+    "pret_eur": "185000",
+    "suprafata_mp": "N/A",
+    "pret_pe_mp": "N/A",
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XDGS1001B"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Pipera",
+    "pret_eur": "96900",
+    "suprafata_mp": "43",
+    "pret_pe_mp": 2253,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XCT80000R"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Pipera",
+    "pret_eur": "199900",
+    "suprafata_mp": "91",
+    "pret_pe_mp": 2196,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XCT80000M"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Pipera",
+    "pret_eur": "127500",
+    "suprafata_mp": "91",
+    "pret_pe_mp": 1401,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002FB"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Pipera",
+    "pret_eur": "116000",
+    "suprafata_mp": "79",
+    "pret_pe_mp": 1468,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002FA"
+  },
+  {
+    "titlu": "Apartament cu 2 camere \\u00een Pipera",
+    "pret_eur": "86289",
+    "suprafata_mp": "50",
+    "pret_pe_mp": 1725,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002B5"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Pipera",
+    "pret_eur": "98771",
+    "suprafata_mp": "50",
+    "pret_pe_mp": 1975,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001OJ"
+  },
+  {
+    "titlu": "Apartament cu 2 camere semidecomandat \\u00een Pipera",
+    "pret_eur": "219318",
+    "suprafata_mp": "56",
+    "pret_pe_mp": 3916,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XG3600000"
+  },
+  {
+    "titlu": "Apartament cu 3 camere \\u00een Parcul Carol",
+    "pret_eur": "212500",
+    "suprafata_mp": "125",
+    "pret_pe_mp": 1700,
+    "zona": "Parcul Carol",
+    "oras": "Sector 4",
+    "link": "https://www.imobiliare.ro/oferta/XCKN0000A"
+  },
+  {
+    "titlu": "Garsonier\\u0103 semidecomandat\\u0103 \\u00een Central",
+    "pret_eur": "66000",
+    "suprafata_mp": "N/A",
+    "pret_pe_mp": "N/A",
+    "zona": "Central",
+    "oras": "Ultracentral",
+    "link": "https://www.imobiliare.ro/oferta/XGAF00000"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Noua",
+    "pret_eur": "138380",
+    "suprafata_mp": "74",
+    "pret_pe_mp": 1870,
+    "zona": "Noua",
+    "oras": "Brasov",
+    "link": "https://www.imobiliare.ro/oferta/XCAD0001F"
+  },
+  {
+    "titlu": "Garsonier\\u0103 decomandat\\u0103 \\u00een Tractorul",
+    "pret_eur": "92700",
+    "suprafata_mp": "37",
+    "pret_pe_mp": 2505,
+    "zona": "Tractorul",
+    "oras": "Brasov",
+    "link": "https://www.imobiliare.ro/oferta/XF6U0000R"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Pipera",
+    "pret_eur": "179900",
+    "suprafata_mp": "114",
+    "pret_pe_mp": 1578,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XENF0009T"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Bartolomeu",
+    "pret_eur": "124800",
+    "suprafata_mp": "52",
+    "pret_pe_mp": 2400,
+    "zona": "Bartolomeu",
+    "oras": "Brasov",
+    "link": "https://www.imobiliare.ro/oferta/XAF300002"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Nord",
+    "pret_eur": "181800",
+    "suprafata_mp": "73",
+    "pret_pe_mp": 2490,
+    "zona": "Nord",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/X49J0007C"
+  },
+  {
+    "titlu": "Garsonier\\u0103 semidecomandat\\u0103 \\u00een Pipera",
+    "pret_eur": "109000",
+    "suprafata_mp": "48",
+    "pret_pe_mp": 2270,
+    "zona": "Pipera",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XG3F00001"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Militari",
+    "pret_eur": "134850",
+    "suprafata_mp": "72",
+    "pret_pe_mp": 1872,
+    "zona": "Militari",
+    "oras": "Sector 6",
+    "link": "https://www.imobiliare.ro/oferta/X9PA0037R"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "420000",
+    "suprafata_mp": "N/A",
+    "pret_pe_mp": "N/A",
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XFOS00006"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "210000",
+    "suprafata_mp": "52",
+    "pret_pe_mp": 4038,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XFOS00002"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "270000",
+    "suprafata_mp": "53",
+    "pret_pe_mp": 5094,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XFOS00003"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "242412",
+    "suprafata_mp": "73",
+    "pret_pe_mp": 3320,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002GG"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "236000",
+    "suprafata_mp": "62",
+    "pret_pe_mp": 3806,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002GD"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "266796",
+    "suprafata_mp": "133",
+    "pret_pe_mp": 2005,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002G7"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "201000",
+    "suprafata_mp": "74",
+    "pret_pe_mp": 2716,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002G6"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "278588",
+    "suprafata_mp": "43",
+    "pret_pe_mp": 6478,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002G5"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "214364",
+    "suprafata_mp": "98",
+    "pret_pe_mp": 2187,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF002A0"
+  },
+  {
+    "titlu": "Penthouse cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "242000",
+    "suprafata_mp": "100",
+    "pret_pe_mp": 2420,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF00278"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "202639",
+    "suprafata_mp": "98",
+    "pret_pe_mp": 2067,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF0024S"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "219318",
+    "suprafata_mp": "74",
+    "pret_pe_mp": 2963,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001VO"
+  },
+  {
+    "titlu": "Apartament cu 3 camere decomandat \\u00een Floreasca",
+    "pret_eur": "280250",
+    "suprafata_mp": "85",
+    "pret_pe_mp": 3297,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001IP"
+  },
+  {
+    "titlu": "Apartament cu 2 camere decomandat \\u00een Floreasca",
+    "pret_eur": "218900",
+    "suprafata_mp": "87",
+    "pret_pe_mp": 2516,
+    "zona": "Floreasca",
+    "oras": "Sector 1",
+    "link": "https://www.imobiliare.ro/oferta/XBNF001IK"
+  }
+]
